@@ -238,7 +238,7 @@ def init():
                 print(green("Your data has been deleted successfully"))
                 time.sleep(2)
                 os.system("cls" if os.name == "nt" else "clear")
-                main();
+                exit_animation();
             elif prompt in ['n', 'no']:
                 main_men_animation()
                 main();
