@@ -1,5 +1,5 @@
 # Off The Broker 🥸
-CLI tool that automates opt-out requests to data brokers via email
+CLI tool that automates opt-out requests to Data Brokers via email
 
 ![Alt text](images/1000001640.jpg)
 
